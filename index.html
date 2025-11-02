@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fileio - Smart File Organisation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #222;
+      background-color: #f9fafc;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0a84ff;
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-button {
+      background: #fff;
+      color: #0a84ff;
+      padding: 14px 32px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .cta-button:hover {
+      background: #e6f0ff;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .feature {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    .feature h3 {
+      color: #0a84ff;
+      margin-bottom: 15px;
+    }
+
+    .pricing {
+      text-align: center;
+    }
+
+    .plans {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .plan {
+      background: #fff;
+      border: 2px solid #e0e0e0;
+      border-radius: 10px;
+      width: 250px;
+      padding: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .plan h4 {
+      color: #0a84ff;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .plan p {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: #0a84ff;
+      color: #fff;
+    }
+
+    footer a {
+      color: #fff;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    /* Signup form styling */
+    #signup {
+      background: #f0f7ff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    #signup input[type="email"] {
+      padding: 12px 15px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-right: 10px;
+      font-size: 1rem;
+    }
+
+    #signup button {
+      background: #0a84ff;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    #signup button:hover {
+      background: #006fe6;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fileio</h1>
+    <p>A file organisation app that organises your files for you. Easy to integrate into your existing workflow — just click <strong>"Save with Fileio"</strong> and let it work its magic.</p>
+    <a href="#signup" class="cta-button">Sign Up Now</a>
+  </header>
+
+  <section>
+    <h2 style="text-align:center;">Why Fileio?</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Powered by AI</h3>
+        <p>Smart technology does the hard work for you. Fileio automatically categorises, tags, and sorts your files in seconds.</p>
+      </div>
+      <div class="feature">
+        <h3>Optimised for Performance</h3>
+        <p>Instant syncing and zero downtime mean your files are always accessible and up to date.</p>
+      </div>
+      <div class="feature">
+        <h3>Seamless Integration</h3>
+        <p>Works effortlessly with your current file workflow — no setup hassles, just pure productivity.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing">
+    <h2>Plans for Every File User</h2>
+    <p>All plans come with a 7-day free trial.</p>
+    <div class="plans">
+      <div class="plan">
+        <h4>Monthly</h4>
+        <p>£10 / month</p>
+      </div>
+      <div class="plan">
+        <h4>Yearly</h4>
+        <p>£100 / year</p>
+      </div>
+      <div class="plan">
+        <h4>Student</h4>
+        <p>£5 / month</p>
+      </div>
+      <div class="plan">
+        <h4>Founding Member</h4>
+        <p>£5 / month</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="signup">
+    <h2>Sign Up for Fileio</h2>
+    <p>Enter your email below to sign up for Fileio!.</p>
+
+    <!-- ✅ Corrected form tag -->
+    <form action="https://formspree.io/f/xyzbllyq" method="POST" style="margin-top:20px;">
+      <input type="email" name="email" placeholder="Your email address" required>
+      <button type="submit">Sign Up</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Ready to transform your productivity? <a href="#signup">Click here to sign up now!</a></p>
+    <p>© 2025 Fileio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
